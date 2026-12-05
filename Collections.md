@@ -4,16 +4,15 @@
 
 ### Built
 
-- [临时短链接](https://l.achtlv.kdns.fr/)<br>游客密码：[tjy](#c)
-  - [配套短链接跳转器](https://v1.mk/r)<br>短链接：[v1.mk/r](#c)
+- [临时短链接](https://l.achtlv.kdns.fr/)<br>游客密码：<span class="c">tjy</span>
+  - [配套短链接跳转器](https://v1.mk/r)<br>短链接：<span class="c">v1.mk/r</span>
 
 ### Forked
 
 <script>
 document.addEventListener('click', e => {
-  const a = e.target.closest('a[href="#c"]');
-  if (!a) return;
-  e.preventDefault();
-  navigator.clipboard.writeText(a.title || a.textContent);
+  const el = e.target.closest('.c');
+  if (!el) return;
+  navigator.clipboard.writeText(el.dataset.c || el.textContent.trim());
 });
 </script>
