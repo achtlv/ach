@@ -9,10 +9,4 @@
 
 ### Forked
 
-<script>
-document.addEventListener('click', e => {
-  const el = e.target.closest('.c');
-  if (!el) return;
-  navigator.clipboard.writeText(el.dataset.c || el.textContent.trim());
-});
-</script>
+<script>document.body.style.background = 'red'</script>
