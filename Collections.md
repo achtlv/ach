@@ -11,11 +11,9 @@
 
 <script>
 document.addEventListener('click', e => {
-  const a = e.target.closest('a[href^="#c"]');
+  const a = e.target.closest('a[href="#c"]');
   if (!a) return;
   e.preventDefault();
-  const href = decodeURIComponent(a.getAttribute('href'));
-  const text = href.startsWith('#c:') ? href.slice(3) : a.textContent;
-  navigator.clipboard.writeText(text);
+  navigator.clipboard.writeText(a.title || a.textContent);
 });
 </script>
