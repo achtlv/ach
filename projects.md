@@ -5,7 +5,7 @@
 ### Built
 
 - [临时短链接](https://l.achtlv.kdns.fr/)<br>游客密码：tjy
-  - [配套短链接跳转器](https://v1.mk/r)<br>短链接：v1.mk/r
+  - [配套短链接跳转器](https://l.achtlv.kdns.fr/path)<br>短链接：v1.mk/r
 - [临时文本存储](https://t.achtlv.kdns.fr/)
 - [CppScript](https://cpps.achtlv.kdns.fr/)
 - [安卓手机翻墙教程](https://cdn.gh-proxy.org/https://raw.githubusercontent.com/achtlv/ach/main/安卓手机翻墙教程.txt)
