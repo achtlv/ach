@@ -9,9 +9,9 @@
 - [临时文本存储](https://t.achtlv.kdns.fr/)
 - [CppScript](https://cpps.achtlv.kdns.fr/)
 - [安卓手机翻墙教程](https://cdn.gh-proxy.org/https://raw.githubusercontent.com/achtlv/ach/main/安卓手机翻墙教程.txt)
-- [GitHub Realese Assets加速](https://gr.achtlv.kdns.fr/)
-- [Cloudflare下载加速](https://d.achtlv.kdns.fr/)<br>在不需要加速的地区使用时会跳转回原站
-  - [Clash Meta for Android 特化下载加速](https://clash.achtlv.kdns.fr/)<br>自动下载 Clash Meta for Android 最新全兼容版，不依赖 GitHub API
+- [Cloudflare下载加速](https://d.achtlv.kdns.fr/)<br>在无需加速的地区使用时会跳转回原站
+- [GitHub Release Assets 加速](https://gr.achtlv.kdns.fr/)
+  - [Clash Meta for Android 下载](https://l.achtlv.kdns.fr/cmfa)<br>GitHub Release Assets 下载加速的 Clash Meta for Android 全兼容版特化版，不依赖 GitHub API
 - [网址导航](https://achtlv.kdns.fr/)
 - [微机课网址导航](https://l.achtlv.kdns.fr/wjk)
 - [高中电子课本在线预览](https://l.achtlv.kdns.fr/kb)
